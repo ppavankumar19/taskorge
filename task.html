@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskTrack - Task Detail</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">TaskTrack</a>
+      <div class="navbar-right">
+        <span class="navbar-user" id="user-email"></span>
+        <button class="btn btn-ghost btn-sm" id="btn-signout">Sign Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="task-content">
+    <div id="error-banner" class="banner banner-error mt-2" hidden role="alert"></div>
+
+    <div class="page-header">
+      <a href="index.html" class="back-link">&#8592; Back to tasks</a>
+      <h1>
+        <span id="task-title">Loading...</span>
+        <span id="task-difficulty" class="badge"></span>
+      </h1>
+      <div id="task-categories" class="task-card-categories mt-1"></div>
+    </div>
+
+    <!-- Prerequisites -->
+    <section id="prereq-section" hidden>
+      <h2 class="section-title">Prerequisites</h2>
+      <ul id="prereq-list" class="prereq-list" role="list"></ul>
+    </section>
+
+    <!-- Description -->
+    <div class="task-detail-card">
+      <section class="task-description" id="task-description"></section>
+    </div>
+
+    <!-- Solution -->
+    <section id="solution-section" class="solution-section" hidden>
+      <button id="toggle-solution" class="btn btn-secondary" aria-expanded="false" aria-controls="solution-block">
+        Show Solution
+      </button>
+      <div id="solution-block" class="solution-block" hidden>
+        <pre><code id="solution-text"></code></pre>
+      </div>
+    </section>
+
+    <!-- Mark Complete -->
+    <div class="mt-3" style="padding-bottom:2rem">
+      <button id="btn-complete" class="btn btn-primary">Mark as Complete</button>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/tasks.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', initTaskDetail);
+  </script>
+</body>
+</html>
