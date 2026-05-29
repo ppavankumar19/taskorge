@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskTrack - Tasks</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">TaskTrack</a>
+      <div class="navbar-right">
+        <a href="admin.html" class="btn btn-ghost btn-sm" id="btn-admin" style="display:none">Admin</a>
+        <span class="navbar-user" id="user-email"></span>
+        <button class="btn btn-ghost btn-sm" id="btn-signout">Sign Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="error-banner" class="banner banner-error mt-2" hidden role="alert"></div>
+
+    <!-- Search -->
+    <div class="search-bar">
+      <span class="search-icon">&#128269;</span>
+      <input type="text" id="search-input" placeholder="Search tasks..." aria-label="Search tasks">
+    </div>
+
+    <!-- Category Filter -->
+    <div id="category-filter" class="filter-bar" role="toolbar" aria-label="Filter by category"></div>
+
+    <!-- Task Count -->
+    <div id="task-count" class="text-sm text-muted mb-1"></div>
+
+    <!-- Task Grid -->
+    <div id="task-grid" class="task-grid">
+      <div class="loading-container"><span class="spinner"></span> Loading tasks...</div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/categories.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', initTaskList);
+  </script>
+</body>
+</html>
