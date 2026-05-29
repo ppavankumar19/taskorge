@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskTrack - Admin</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar" role="navigation" aria-label="Admin navigation">
+    <div class="container">
+      <a href="admin.html" class="navbar-brand">TaskTrack <span class="badge badge-category" style="font-size:0.65rem;vertical-align:middle">Admin</span></a>
+      <div class="navbar-right">
+        <a href="index.html" class="btn btn-ghost btn-sm">Student View</a>
+        <span class="navbar-user" id="user-email"></span>
+        <button class="btn btn-ghost btn-sm" id="btn-signout">Sign Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar" role="navigation" aria-label="Admin sections">
+      <a href="#" class="admin-sidebar-link active" data-section="tasks">Tasks</a>
+      <a href="#" class="admin-sidebar-link" data-section="categories">Categories</a>
+      <a href="#" class="admin-sidebar-link" data-section="solutions">Solutions</a>
+      <a href="#" class="admin-sidebar-link" data-section="prerequisites">Prerequisites</a>
+      <a href="#" class="admin-sidebar-link" data-section="students">Students</a>
+    </aside>
+
+    <div class="admin-content">
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card"><div class="stat-value" id="stat-tasks">-</div><div class="stat-label">Total Tasks</div></div>
+        <div class="stat-card"><div class="stat-value" id="stat-categories">-</div><div class="stat-label">Categories</div></div>
+        <div class="stat-card"><div class="stat-value" id="stat-students">-</div><div class="stat-label">Students</div></div>
+        <div class="stat-card"><div class="stat-value" id="stat-solutions">-</div><div class="stat-label">Solutions</div></div>
+      </div>
+
+      <!-- Tasks Section -->
+      <section id="section-tasks" class="admin-section">
+        <div class="flex items-center justify-between mb-2 flex-wrap gap-1">
+          <h2>Tasks</h2>
+          <button class="btn btn-primary btn-sm" onclick="showAddTaskModal()">+ Add Task</button>
+        </div>
+        <div class="admin-search">
+          <input type="text" id="tasks-search" placeholder="Search tasks..." oninput="filterAdminTable('tasks-tbody', this.value)">
+        </div>
+        <div class="table-wrapper card">
+          <table>
+            <thead><tr><th>Title</th><th>Difficulty</th><th>Status</th><th>Created</th><th>Actions</th></tr></thead>
+            <tbody id="tasks-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Categories Section -->
+      <section id="section-categories" class="admin-section" hidden>
+        <div class="flex items-center justify-between mb-2 flex-wrap gap-1">
+          <h2>Categories</h2>
+          <button class="btn btn-primary btn-sm" onclick="showAddCategoryModal()">+ Add Category</button>
+        </div>
+        <div class="table-wrapper card">
+          <table>
+            <thead><tr><th>Name</th><th>Description</th><th>Tasks</th><th>Actions</th></tr></thead>
+            <tbody id="categories-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Solutions Section -->
+      <section id="section-solutions" class="admin-section" hidden>
+        <h2 class="mb-2">Solutions</h2>
+        <div class="admin-search">
+          <input type="text" id="solutions-search" placeholder="Search by task name..." oninput="filterAdminTable('solutions-tbody', this.value)">
+        </div>
+        <div class="table-wrapper card">
+          <table>
+            <thead><tr><th>Task</th><th>Status</th><th>Preview</th><th>Actions</th></tr></thead>
+            <tbody id="solutions-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Prerequisites Section -->
+      <section id="section-prerequisites" class="admin-section" hidden>
+        <h2 class="mb-2">Prerequisites</h2>
+        <div id="prereq-container"></div>
+      </section>
+
+      <!-- Students Section -->
+      <section id="section-students" class="admin-section" hidden>
+        <h2 class="mb-2">Students</h2>
+        <div class="table-wrapper card">
+          <table>
+            <thead><tr><th>Username / ID</th><th>Role</th><th>Tasks Completed</th><th>Joined</th></tr></thead>
+            <tbody id="students-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Task Modal (with category assignment) -->
+  <div id="task-modal" class="modal-overlay" hidden>
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="task-modal-title">Add Task</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeTaskModal()">&times;</button>
+      </div>
+      <form id="task-form">
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="task-input-title">Title</label>
+            <input type="text" id="task-input-title" class="form-control" required minlength="5" maxlength="120" placeholder="e.g. Sum of 2 numbers">
+          </div>
+          <div class="form-group">
+            <label for="task-input-description">Description</label>
+            <textarea id="task-input-description" class="form-control" required minlength="20" rows="4" placeholder="Describe the task in detail (min 20 chars)"></textarea>
+          </div>
+          <div class="flex gap-1">
+            <div class="form-group" style="flex:1">
+              <label for="task-input-difficulty">Difficulty</label>
+              <select id="task-input-difficulty" class="form-control" required>
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+            <div class="form-group" style="flex:1">
+              <label>&nbsp;</label>
+              <label style="display:flex;align-items:center;gap:0.5rem;padding:0.625rem 0">
+                <input type="checkbox" id="task-input-active" checked> Active
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Categories</label>
+            <div id="task-categories-checkboxes" class="flex flex-wrap gap-1" style="padding:0.5rem 0"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="closeTaskModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Task</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Category Modal -->
+  <div id="cat-modal" class="modal-overlay" hidden>
+    <div class="modal" style="max-width:480px">
+      <div class="modal-header">
+        <h3 id="cat-modal-title">Add Category</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeCatModal()">&times;</button>
+      </div>
+      <form id="cat-form">
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="cat-input-name">Name</label>
+            <input type="text" id="cat-input-name" class="form-control" required minlength="2" maxlength="60" placeholder="e.g. Algorithms">
+          </div>
+          <div class="form-group">
+            <label for="cat-input-desc">Description</label>
+            <textarea id="cat-input-desc" class="form-control" rows="3" placeholder="Optional description"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="closeCatModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Category</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Solution Modal (with Markdown Editor) -->
+  <div id="sol-modal" class="modal-overlay" hidden>
+    <div class="modal" style="max-width:720px">
+      <div class="modal-header">
+        <h3 id="sol-modal-title">Edit Solution</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeSolModal()">&times;</button>
+      </div>
+      <form id="sol-form">
+        <div class="modal-body">
+          <div class="form-group">
+            <label>Solution Content</label>
+            <div class="editor-wrapper">
+              <div class="editor-tabs">
+                <button type="button" class="editor-tab active" onclick="switchEditorTab('write')">Write</button>
+                <button type="button" class="editor-tab" onclick="switchEditorTab('preview')">Preview</button>
+              </div>
+              <div id="editor-write">
+                <div class="editor-toolbar">
+                  <button type="button" title="Bold" onclick="insertMd('**', '**')"><b>B</b></button>
+                  <button type="button" title="Italic" onclick="insertMd('*', '*')"><i>I</i></button>
+                  <button type="button" title="Inline code" onclick="insertMd('`', '`')">code</button>
+                  <div class="sep"></div>
+                  <button type="button" title="Code block" onclick="insertMd('\n```\n', '\n```\n')">{ }</button>
+                  <button type="button" title="Heading" onclick="insertMd('\n## ', '')">H2</button>
+                  <button type="button" title="List" onclick="insertMd('\n- ', '')">List</button>
+                  <button type="button" title="Link" onclick="insertMd('[', '](url)')">Link</button>
+                </div>
+                <textarea id="sol-input-content" class="editor-textarea" required minlength="10" placeholder="Write your solution here... Supports Markdown formatting."></textarea>
+              </div>
+              <div id="editor-preview" class="editor-preview" style="display:none"></div>
+            </div>
+            <p class="form-help">Supports Markdown: **bold**, *italic*, `code`, ```code blocks```, ## headings, - lists</p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="closeSolModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Solution</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/admin.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', initAdmin);
+  </script>
+</body>
+</html>
