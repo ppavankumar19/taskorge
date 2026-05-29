@@ -1,0 +1,607 @@
+# 📚 Learning Task Log
+
+> A structured reference of all learning tasks and explorations — organised chronologically and by topic.
+
+---
+
+## 📌 Table of Contents
+
+- [Foundation Tasks (Undated)](#-foundation-tasks-undated)
+- [2025 Tasks](#-2025-tasks)
+  - [August 2025](#august-2025)
+  - [September 2025](#september-2025)
+  - [October 2025](#october-2025)
+  - [November 2025](#november-2025)
+  - [December 2025](#december-2025)
+- [2026 Tasks](#-2026-tasks)
+  - [January 2026](#january-2026)
+  - [February 2026](#february-2026)
+  - [March 2026](#march-2026)
+- [Topics & Categories Index](#-topics--categories-index)
+
+---
+
+## 📋 Foundation Tasks (Undated)
+
+---
+
+### 🔧 Systems & Compilers
+
+- [ ] When the C language was first created, how was the compiler built and using which languages?
+- [ ] Explore `grep` and `find` commands.
+- [ ] Create your own custom binaries, put them in a folder, and add that folder to the `$PATH` variable.
+- [ ] How does image compression work?
+
+---
+
+### 💻 C Programming
+
+- [ ] Write down declaration statements, commenting statements, errors, and warnings in C programming.
+- [ ] Debug `product_function.c` — identify local variable addresses, return addresses, and verify the increasing/decreasing order of addresses.
+- [ ] Write a billing program that takes item name, number of items, cost per item, and prints the total cost and total bill.
+- [ ] For `sum.c`, create an `input.txt` which contains the inputs to `sum.c` using `>` and `<` redirection operators with `./sum`.
+- [ ] Find a particular record using a hash table in C.
+- [ ] Create a binary `sum.exe` on Ubuntu VM, push to GitHub, pull to local machine, and use `hexedit` to inspect the binary file.
+- [ ] Debug the following code and print the memory of the variable at every line using `memory read <address of ch>`:
+  ```c
+  #include <stdio.h>
+  int main() {
+      char ch;
+      scanf("%c", &ch);
+      ch = ch - ('a' - 'A');
+      printf("%c", ch);
+      return 0;
+  }
+  ```
+
+---
+
+### 🗂️ File Systems
+
+- [ ] How are files named and stored on disk?
+- [ ] How does the OS locate a file on disk?
+- [ ] How is disk space allocated and managed?
+
+---
+
+## 📅 2025 Tasks
+
+---
+
+### August 2025
+
+#### 28 Aug 2025
+
+- [ ] Daily: Create a 2–3 minute video on a topic and upload it to your YouTube channel.
+
+---
+
+### September 2025
+
+#### 10 Sep 2025
+
+- [ ] Add a few binaries to a folder, add that folder to the system `$PATH`, and run the commands from three different directory locations.
+
+---
+
+#### 23 Sep 2025
+
+- [ ] Explore VIM.
+- [ ] `man ssh` — read and understand the SSH manual.
+- [ ] How do you handle files and folders with spaces in their names?
+
+---
+
+#### 24 Sep 2025
+
+- [ ] What is an absolute path and what is a relative path?
+- [ ] Explore HTML tags: `<p>`, `<pre>`, `<br>`.
+- [ ] Create a movie directory structure.
+- [ ] Download an APK file, change the extension to `.zip`, unzip it, and explore its contents.
+
+---
+
+#### 26 Sep 2025
+
+- [ ] Explore ASCII chart, UTF-8, and UTF-16.
+- [ ] Explore file formats: HTML, XML, Markdown, markup, JSON, TXT.
+
+---
+
+### October 2025
+
+#### 13 Oct 2025
+
+- [ ] Get the SQLite database file from your WhatsApp onto your computer and explore the file.
+- [ ] Make cold calls as a recruiter to 5 companies of size 50–100 employees.
+
+---
+
+#### 14 Oct 2025
+
+- [ ] How does HFSX differ from HFS+ in terms of case sensitivity?
+- [ ] What happens when an inode is corrupted or lost?
+- [ ] In which version of NTFS was encryption introduced?
+
+---
+
+#### 16 Oct 2025
+
+- [ ] What are the different types of storage available in AWS services — with read speed, write speed, and cost?
+- [ ] What are Linux commands like `chmod` that change the metadata of a file?
+
+---
+
+#### 19 Oct 2025
+
+- [ ] What happens to the data in main memory when a program ends or crashes?
+- [ ] Why do we use hard disks or SSDs to store data permanently?
+- [ ] What is a file system in simple words?
+- [ ] What is the difference between a file name and the contents of the file?
+- [ ] Why are files stored in blocks instead of a byte at a time?
+
+---
+
+#### 21 Oct 2025
+
+- [ ] Explore `man grep` and `man find`.
+- [ ] Create your own custom binaries, put them in a folder, and add that folder to the `$PATH` variable using `.bashrc`.
+
+---
+
+#### 22 Oct 2025
+
+- [ ] Write functions for `prime` and `product` in C, debug them, and run a backtrace.
+
+---
+
+#### 23 Oct 2025
+
+- [ ] Explore URI, URL, and link — what are the differences?
+- [ ] Record a video on the topic: "Is code and a program the same thing?"
+- [ ] Comment out declarations in a C file, compile it, and write down all the errors and warnings produced.
+
+---
+
+#### 30 Oct 2025
+
+- [ ] Explore `fopen`, `fprintf`, and `fclose` functions in C.
+- [ ] Write a program to print a bill — take item name, number of items, and cost per item for three items as an example.
+- [ ] How do you convert a file into an executable using `chmod`?
+- [ ] Create a binary named `sum.exe` on Ubuntu, push to GitHub, pull to local machine, run the binary, and record your observations.
+
+---
+
+#### 31 Oct 2025
+
+- [ ] Debug the following code and print the memory at every line using the `memory read` command:
+  ```c
+  char ch;
+  scanf("%c", &ch);
+  ch = ch - (0x20);
+  ch = ch - ('a' - 'A');
+  ```
+- [ ] Explore the following file formats: MP4, MP3, PDF, DOCX, JPG, PNG.
+- [ ] Take inputs `num1 = 0x44434241`, `num2 = 0x68676665`. Store these numbers in a `.txt` file using `fprintf`, `fwrite`, and `fclose`.
+- [ ] Save `ABCD` in a `.txt` file and inspect the hex values using `xxd`.
+- [ ] `man xxd` — read and understand the manual.
+- [ ] Save the return value of `fprintf` and observe what it returns.
+- [ ] What do `fprintf`, `fscanf`, `printf`, and `scanf` return?
+
+---
+
+### November 2025
+
+#### 3 Nov 2025
+
+- [ ] `man echo` — how do you suppress the trailing newline in `echo`?
+- [ ] Explore `exiftool` using `exiftool <filename>`, then change permissions using `chmod`.
+- [ ] Run a program that takes input from `input.txt`, saves output to `output.txt`, and saves errors to `error.txt` using redirection operators.
+- [ ] `man tac`, `man tail`, `man head`, `man more`.
+- [ ] Write five integers to a file in C, read them back from the file, and print them to stdout.
+- [ ] Run `cat <existing-filename> <non-existing-filename>` and record your errors and observations.
+- [ ] Write a C program to print the ASCII chart.
+- [ ] Write a C program to print the bytes of an integer in Little Endian style and then in Big Endian style.
+- [ ] Explore logic gates and 2's complement.
+
+---
+
+#### 4 Nov 2025
+
+- [ ] Write a C program that generates errors and stores them in a file.
+- [ ] Create a file and a directory inside a directory. Run `ls -l` and observe the output.
+- [ ] Explore `readelf` and observe the metadata of a binary file using options `-a` and `-h`.
+
+---
+
+#### 5 Nov 2025
+
+- [ ] Install all the tools used in the remote cloud onto your local virtual machine using a single command.
+
+---
+
+#### 10 Nov 2025
+
+- [ ] Stop and restart the `sshd` service.
+
+---
+
+#### 11 Nov 2025
+
+- [ ] Explore the open-source code of the Linux kernel and TCP implementation.
+- [ ] Explore `netcat` and `curl`.
+
+---
+
+#### 12 Nov 2025
+
+- [ ] Explore developer resources from the Google I/O and WWDC 2025 events.
+- [ ] What do the latest SDKs from Google I/O and WWDC contain?
+- [ ] What are other SDKs available for developers?
+- [ ] Read the *Introduction to HTTP* book by Launch School.
+- [ ] List 4 responsive websites and 4 non-responsive websites.
+
+---
+
+#### 17 Nov 2025
+
+- [ ] Run `netcat -l` on a remote server and a VM, then make a request and observe the raw HTTP headers.
+- [ ] What is Ed25519? What do the public and private keys contain, and how are they generated?
+- [ ] How long would a supercomputer take to break modern encryption?
+- [ ] What is a checksum and how is it computed?
+- [ ] Run a Python HTTP server on Ubuntu and try to connect from a friend's browser. What happens — does it connect? If not, why?
+- [ ] Explore port forwarding to understand how two machines can transfer data.
+
+---
+
+#### 22 Nov 2025
+
+- [ ] Explore the `pkill` command — why and where is it used?
+- [ ] What types of SoC chips are available in your mobile phone? Which company created them? Do they take a licence from ARM?
+- [ ] Is a JVM running on your mobile phone?
+
+---
+
+#### 24 Nov 2025
+
+- [ ] Create the following `sample.py` file and inspect its disassembly:
+  ```python
+  num1 = 2
+  num2 = 3
+  num1 = num1 + num2
+  print(num1)
+  ```
+- [ ] Write Python code that deliberately generates errors.
+- [ ] Debug `sum.py` using the Python Debugger (PDB).
+
+---
+
+#### 25 Nov 2025
+
+- [ ] Find a sample open-source project and try to understand its code structure.
+- [ ] Where can you find open LLM models and how do you use them?
+- [ ] Complete two contributions to any open-source project.
+
+---
+
+#### 26 Nov 2025
+
+- [ ] Explore basic SQLite using SQL commands.
+- [ ] Explore REPL-type shells and playgrounds for other languages: Java, C, SQL, JavaScript, etc.
+- [ ] Create a table with `name` and `height` columns. Inspect the `.db` file using `xxd` before and after inserting data.
+- [ ] In SQLite, experiment with `PRIMARY KEY`.
+
+---
+
+#### 28 Nov 2025
+
+- [ ] Write a SQL query to add a new flight from Visakhapatnam with a duration of 60 minutes into the flight table.
+- [ ] Explore `locals()` and `args` in Python PDB.
+
+---
+
+### December 2025
+
+#### 3 Dec 2025
+
+- [ ] Write clean, well-structured code for finding a number in an array.
+- [ ] Create a C program with one global variable and one function (alongside `main`) that has two local variables, one of which must be a static variable:
+  - **a)** Compile the program and verify that global and static variables are part of the data section.
+  - **b)** Print the addresses of both static, global, and other variables and verify them.
+  - **c)** How do you find the data segment address?
+
+---
+
+#### 5 Dec 2025
+
+- [ ] Open the browser DevTools, clear everything under the Network tab. Now open a website and observe all the activity under the Network tab. Write down your observations.
+
+---
+
+#### 11 Dec 2025
+
+- [ ] Write a Python script that connects to a SQLite database and executes the required queries to print the answers to the first three flight questions.
+
+---
+
+#### 12 Dec 2025
+
+- [ ] What is the memory size and speed of the L1 and L2 cache in your computer and mobile processor?
+
+---
+
+#### 16 Dec 2025
+
+- [ ] Explore class, object, and instance in Python.
+- [ ] What are the different types of instances (VM sizes) available in AWS, Azure, and Google Cloud?
+
+---
+
+#### 17 Dec 2025
+
+- [ ] Create two Python functions in the Python REPL and call each of them three times.
+- [ ] Explore the DOM (Document Object Model).
+
+---
+
+#### 18 Dec 2025
+
+- [ ] Write down all the functions that appear below `main` in the call stack.
+
+---
+
+#### 22 Dec 2025
+
+- [ ] Create slides using Gamma explaining the execution model details for C, Python, and Java.
+- [ ] Change the return address to the calling address (in a debugger).
+- [ ] Create 3 recordings of your `lldb` sessions using Asciinema.
+- [ ] Create dummy data using an AI tool specific to your application.
+- [ ] Measure the time difference for 10 queries with and without database indexing.
+
+---
+
+## 📅 2026 Tasks
+
+---
+
+### January 2026
+
+#### 27 Jan 2026
+
+- [ ] Explore keyboard events, mouse events, button events, text box events, radio button events, and checkbox events.
+- [ ] Try to encode the information about event types in an optimised structure — e.g., as a list or array.
+
+---
+
+#### 29 Jan 2026
+
+- [ ] HTTPie vs HTTP — what is the difference?
+- [ ] Explore Postman.
+- [ ] What are all the Linux packages installed on your machine so far?
+- [ ] What is an index in a textbook?
+- [ ] What is an index in a database?
+- [ ] What is an index in an array?
+- [ ] Why is the default file name `index.html`?
+- [ ] What does the local package index contain in Linux?
+- [ ] Install a few random packages on Linux and understand every word in the output after running the install command.
+- [ ] What is metadata — explain it in different contexts.
+- [ ] Is there metadata in a database?
+
+---
+
+#### 30 Jan 2026
+
+- [ ] When a client connects to the server and the server doesn't send a response within 2 minutes, does the client terminate the connection? Explore how timeout behaviour works.
+- [ ] Start a Python service with a debugger and add a breakpoint to a function (`get_students`). Run it, then make a GET request from a client for that specific API. When the breakpoint hits, don't do anything — wait and observe when the client disconnects.
+
+---
+
+### February 2026
+
+#### 25 Feb 2026
+
+- [ ] Research and understand the following terms: LLM, SLM, TLM, Agents, MCP Server, RAG, Web Services.
+
+---
+
+### March 2026
+
+#### 2 Mar 2026
+
+- [ ] Write down all the new concepts, protocols, libraries, and frameworks encountered — maintain a running glossary.
+- [ ] Build a CLI client for your real estate backend (in addition to the existing web client).
+- [ ] Who is the person who found the new approach to training neural networks that gave rise to the deep learning revolution?
+- [ ] Read and understand the paper "Attention Is All You Need".
+- [ ] CAPTCHAs are used to collect annotated training data — explore how this works.
+- [ ] Explore image segmentation with Vision APIs.
+- [ ] Research the AI models studied in your batch. For each model, document:
+  - Versions (previous, current, next if announced)
+  - Release date and creator organisation
+  - Core speciality
+  - List of companies and products using the model and what problem they are solving
+- [ ] What are the maximum and minimum sizes (in GB) for base LLM models?
+- [ ] What are alternatives to GitHub?
+- [ ] Create a GitHub repo with a curated collection of prompts for different use cases.
+- [ ] Daily: spend one hour reading open-source code.
+
+---
+
+#### 10 Mar 2026
+
+- [ ] Read about `struct` in C — its applications and the contexts in which it is most commonly used.
+- [ ] Experiment with classes, objects, and instances in Python.
+
+---
+
+#### 11 Mar 2026
+
+- [ ] `typedef` in C — create user-defined data types and experiment with them.
+
+---
+
+#### 13 Mar 2026
+
+- [ ] Write a C program where `main` has 2 local variables. Define a second function (called by `main` twice) that has a local variable and a static variable. Declare a global variable used in both functions.
+  - **a)** Compile the program and verify that global and static variables are present in the data section.
+  - **b)** Debug the program and print the addresses of all variables. Verify that variables are in their respective memory segments while the program is running.
+  - **c)** How do you find the data segment address range?
+
+- [ ] Find a GitHub repository of an application written in C that works on multiple platforms (Windows, macOS, Linux).
+
+- [ ] Compile two different C programs — one that includes only `<stdio.h>`, and another that includes both `<stdio.h>` and `<math.h>`. Use `--save-temps` with `clang`. Compare both generated `.i` files and write down the differences you observe.
+
+- [ ] Create a website using GitHub Pages with `.md` files only. It must have an `index.html` and a sub-page. Download the build artifacts and compare `README.md` with the generated `index.html` — write down the differences.
+
+---
+
+## 🗂️ Topics & Categories Index
+
+---
+
+### 🖥️ C Programming
+- Declaration, errors, warnings
+- `struct`, `typedef`, user-defined types
+- Billing program, file I/O
+- ASCII chart, endianness (little/big)
+- Return address manipulation
+- `fopen`, `fprintf`, `fscanf`, `fclose`, `fwrite`
+- Static and global variables — data segment
+- Multi-file compilation, preprocessor (`.i` files)
+- Debugging with `lldb`/`gdb` — breakpoints, `bt`, `memory read`
+- Execution model: compilation → native binary
+
+---
+
+### 🐍 Python
+- Classes, objects, instances
+- Bytecode disassembly (`dis` module)
+- PDB debugger — `n`, `s`, `p`, `locals()`, `args`
+- Error types and tracebacks
+- File I/O with `sqlite3` module
+- REPL usage
+- Execution model: interpreted bytecode → CPython VM
+
+---
+
+### 🗄️ Databases & SQL
+- SQLite basics: `CREATE TABLE`, `INSERT`, `SELECT`, `UPDATE`, `DELETE`
+- Primary keys and constraints
+- Indexing: `CREATE INDEX`, `EXPLAIN QUERY PLAN`
+- Performance: query timing with vs. without index
+- WhatsApp `msgstore.db` exploration
+- Schema metadata (`sqlite_master`)
+- Python `sqlite3` module integration
+
+---
+
+### 🐧 Linux & Shell
+- `grep`, `find` with flags and piping
+- `chmod`, `chown`, `stat` — file metadata
+- `$PATH`, `.bashrc`, custom binaries
+- `readelf`, `nm`, ELF binary structure
+- Redirection: `>`, `<`, `2>`, `2>&1`
+- `echo`, `tac`, `head`, `tail`, `more`
+- `pkill`, `systemctl`, `sshd`
+- `exiftool`, `xxd`, `hexedit`
+- Package management: `apt`, `dpkg`, local package index
+- Process and memory: `/proc/<pid>/maps`
+- VIM basics
+
+---
+
+### 🗂️ File Systems
+- Inodes, directory entries, data blocks
+- Block allocation and fragmentation
+- HFS+, HFSX (case sensitivity)
+- NTFS encryption (EFS)
+- File metadata vs. file contents
+- File formats: ELF, MP4, MP3, PDF, DOCX, PNG, JPG, APK
+
+---
+
+### 🌐 Networking & HTTP
+- HTTP request/response cycle, headers, status codes
+- `netcat` for raw TCP visibility
+- `curl`, HTTPie, Postman
+- Port forwarding, NAT, public vs. private IPs
+- Ed25519 cryptography, key generation
+- Checksums: CRC32, SHA-256
+- Client timeout behaviour
+- Browser DevTools → Network tab
+- SSH — flags, tunnels, key types
+
+---
+
+### 🧠 AI, LLMs & Deep Learning
+- LLM, SLM, TLM, Agents, RAG
+- MCP (Model Context Protocol)
+- "Attention Is All You Need" — Transformer architecture
+- Deep learning history
+- Image segmentation with Vision APIs
+- CAPTCHAs as data labelling mechanisms
+- Model sizes, quantisation, local inference
+- Hugging Face — finding and using open models
+- Prompt engineering and prompt collections
+
+---
+
+### ⚙️ Computer Architecture & Low-Level
+- Memory segments: stack, heap, data (`.bss`, `.data`), code (`.text`)
+- Call stack and return addresses
+- L1/L2/L3 cache — sizes and speeds
+- Little-endian vs. big-endian
+- Logic gates, 2's complement
+- ART vs. JVM (Android runtime)
+- ARM SoC chips
+- Execution models: C, Python, Java
+- Compiler bootstrapping
+
+---
+
+### 🌍 Web & Frontend
+- HTML tags: `<p>`, `<pre>`, `<br>`
+- URI, URL, links
+- DOM — structure and JavaScript manipulation
+- DOM events: keyboard, mouse, button, form elements
+- Responsive vs. non-responsive websites
+- GitHub Pages with Markdown
+- `index.html` naming convention
+- Browser DevTools — Network tab
+
+---
+
+### 🔐 Security & Cryptography
+- Ed25519 — elliptic curve, key generation
+- AES-256, RSA-2048 — computational hardness
+- Quantum computing threats to encryption
+- Buffer overflow and return address manipulation
+- NTFS encryption (EFS)
+- SSH key types and usage
+- Checksums — CRC32, MD5, SHA-256
+
+---
+
+### 🛠️ Tools & Workflows
+- Git/GitHub — push, pull, forks, pull requests
+- Asciinema — recording terminal sessions
+- Gamma — presentation creation
+- `lldb` / `gdb` — debugging
+- PDB — Python debugger
+- Postman — API testing
+- `xxd`, `hexedit` — binary inspection
+- VIM — modal editing
+- `sqlite3` CLI
+- CMake — multi-platform C builds
+
+---
+
+### ☁️ Cloud & DevOps
+- AWS: S3, EBS, EFS, Instance Store — speeds and pricing
+- AWS / Azure / GCP instance types
+- `systemctl` service management
+- Deploying and exposing local servers
+- Open-source contribution workflow
+
+---
+
+*Last updated: March 2026*
